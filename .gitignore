@@ -34,7 +34,6 @@ local.properties
 *.keystore
 !debug.keystore
 .kotlin/
-gradle.properties
 
 # node.js
 #
@@ -89,7 +88,6 @@ release-builds/
 *.apk
 *.aab
 !app-release.apk
-android/gradle.properties
 launch.md
 ROADMAP.md
 Features.md
